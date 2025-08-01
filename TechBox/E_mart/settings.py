@@ -13,27 +13,16 @@ from pathlib import Path
 import os
 import environ
 from datetime import timedelta # Keep this import for SIMPLE_JWT
-from decouple import config
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-# SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
-
-SECRET_KEY = env('SECRET_KEY')
-
-ALLOWED_HOSTS = [
-    '.onrender.com',  # This allows any subdomain of onrender.com
-    'localhost',
-    '127.0.0.1',
-]
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
-env = environ.Env()
-environ.Env.read_env(os.path.join(BASE_DIR, '.env'))
+# SECURITY WARNING: keep the secret key used in production secret!
+SECRET_KEY = 'django-insecure-g^ff^h_3w12^r#68bgk7i^n)!-9)3-&3##&$rn(_cu!x9pomp5'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True

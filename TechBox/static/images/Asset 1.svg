@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256.41 338.37">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-3 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-6);
+        mix-blend-mode: screen;
+      }
+
+      .cls-6 {
+        font-family: Montserrat-Italic, Montserrat;
+        font-size: 17.16px;
+        font-style: italic;
+      }
+
+      .cls-7 {
+        letter-spacing: .29em;
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-9 {
+        letter-spacing: .29em;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+
+      .cls-11 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-12 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-13 {
+        isolation: isolate;
+      }
+
+      .cls-14 {
+        letter-spacing: .3em;
+      }
+
+      .cls-15 {
+        letter-spacing: .3em;
+      }
+
+      .cls-16 {
+        letter-spacing: .29em;
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-18 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-19 {
+        font-family: Montserrat-Bold, Montserrat;
+        font-size: 44.14px;
+        font-weight: 700;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="48.27" y1="68.37" x2="217.62" y2="234.38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#81addd"/>
+      <stop offset=".15" stop-color="#77a8da"/>
+      <stop offset=".39" stop-color="#5e9dd5"/>
+      <stop offset=".58" stop-color="#4692d0"/>
+      <stop offset="1" stop-color="#3e7ec0"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="56.34" y1="76.28" x2="210.16" y2="227.06" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="75.78" y1="134.87" x2="236.19" y2="134.87" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#bfc1bf"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="0" y1="54.66" x2="62.45" y2="54.66" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-5" x1="91.39" y1="15.61" x2="122.61" y2="15.61" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-6" x1="138.87" y1="29.25" x2="100.37" y2="179.4" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7b7879"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-13">
+    <g id="Layer_2" data-name="Layer 2">
+      <g id="OBJECTS">
+        <g>
+          <g>
+            <text class="cls-19" transform="translate(46.98 300.43)"><tspan class="cls-3" x="0" y="0">T</tspan><tspan class="cls-10" x="24.85" y="0">e</tspan><tspan class="cls-17" x="52.7" y="0">c</tspan><tspan x="78.61" y="0">hB</tspan><tspan class="cls-2" x="142.87" y="0">o</tspan><tspan x="171.03" y="0">x</tspan></text>
+            <text class="cls-6" transform="translate(35.38 333.87)"><tspan class="cls-7" x="0" y="0">E</tspan><tspan class="cls-16" x="16.5" y="0">c</tspan><tspan class="cls-15" x="31.15" y="0">om</tspan><tspan class="cls-14" x="70.42" y="0">m</tspan><tspan class="cls-15" x="93.82" y="0">e</tspan><tspan class="cls-9" x="109.33" y="0">r</tspan><tspan class="cls-16" x="121.14" y="0">c</tspan><tspan class="cls-15" x="135.8" y="0">e S</tspan><tspan class="cls-14" x="176.67" y="0">h</tspan><tspan class="cls-15" x="193.47" y="0">op</tspan></text>
+          </g>
+          <g>
+            <rect class="cls-18" x="56.04" y="74.4" width="160.41" height="160.41"/>
+            <rect class="cls-1" x="63.39" y="81.76" width="145.7" height="145.7"/>
+            <polygon class="cls-11" points="236.19 54.66 236.19 215.07 223.81 215.07 223.81 67.05 75.78 67.05 75.78 54.66 236.19 54.66"/>
+            <path class="cls-8" d="M31.22,85.89h0c0-17.24-13.98-31.22-31.22-31.22h0c17.24,0,31.22-13.98,31.22-31.22h0c0,17.24,13.98,31.22,31.22,31.22h0c-17.24,0-31.22,13.98-31.22,31.22Z"/>
+            <path class="cls-12" d="M107,31.22h0c0-8.62-6.99-15.61-15.61-15.61h0c8.62,0,15.61-6.99,15.61-15.61h0c0,8.62,6.99,15.61,15.61,15.61h0c-8.62,0-15.61,6.99-15.61,15.61Z"/>
+            <path class="cls-4" d="M75.78,128.01h0c0-8.62-6.99-15.61-15.61-15.61h0c8.62,0,15.61-6.99,15.61-15.61h0c0,8.62,6.99,15.61,15.61,15.61h0c-8.62,0-15.61,6.99-15.61,15.61Z"/>
+            <polygon class="cls-5" points="187.43 81.76 63.39 81.76 63.39 205.79 187.43 81.76"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
